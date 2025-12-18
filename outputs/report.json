@@ -1,0 +1,115 @@
+{
+  "summary": {
+    "rows": 120,
+    "columns": 6
+  },
+  "columns": {
+    "Card Number": {
+      "type": "number",
+      "missing": 0,
+      "unique": 120,
+      "min": 37917693676320.0,
+      "max": 9985698478961184.0,
+      "mean": 4780017062161363.0
+    },
+    "Cardholder Name": {
+      "type": "text",
+      "missing": 0,
+      "unique": 113,
+      "top": [
+        {
+          "value": "Zack Mendez",
+          "count": 3
+        },
+        {
+          "value": "Zoe Nelson",
+          "count": 2
+        },
+        {
+          "value": "Xena Patel",
+          "count": 2
+        },
+        {
+          "value": "Amanda Zimmerman",
+          "count": 2
+        },
+        {
+          "value": "Rosa Ortiz",
+          "count": 2
+        }
+      ]
+    },
+    "Expiry Date": {
+      "type": "text",
+      "missing": 0,
+      "unique": 69,
+      "top": [
+        {
+          "value": "May-25",
+          "count": 5
+        },
+        {
+          "value": "Jun-32",
+          "count": 4
+        },
+        {
+          "value": "Jul-32",
+          "count": 4
+        },
+        {
+          "value": "Aug-32",
+          "count": 4
+        },
+        {
+          "value": "Jun-26",
+          "count": 4
+        }
+      ]
+    },
+    "CVV": {
+      "type": "number",
+      "missing": 0,
+      "unique": 110,
+      "min": 103.0,
+      "max": 994.0,
+      "mean": 556.15
+    },
+    "Amount": {
+      "type": "number",
+      "missing": 0,
+      "unique": 120,
+      "min": 47.5,
+      "max": 4934.7,
+      "mean": 2396.007999999999
+    },
+    "Currency": {
+      "type": "text",
+      "missing": 0,
+      "unique": 13,
+      "top": [
+        {
+          "value": "PKR",
+          "count": 14
+        },
+        {
+          "value": "KWD",
+          "count": 13
+        },
+        {
+          "value": "USD",
+          "count": 12
+        },
+        {
+          "value": "SAR",
+          "count": 12
+        },
+        {
+          "value": "JPY",
+          "count": 10
+        }
+      ]
+    }
+  },
+  "n_rows": 120,
+  "n_cols": 6
+}
